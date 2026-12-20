@@ -5,7 +5,7 @@
 body{background:var(--bg);color:var(--ink)}button,input,select,textarea{font-family:inherit}button{touch-action:manipulation}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .shell{max-width:1240px;padding:28px 28px 100px}
 .hero{position:relative;overflow:hidden;background:#222622;border:1px solid #40483a;border-radius:6px;padding:43px 48px 38px;min-height:300px}
-.hero:after{content:"08";position:absolute;right:31px;top:-77px;font-family:"Barlow Condensed",sans-serif;font-size:330px;line-height:1;font-weight:900;letter-spacing:-.09em;color:#31392c;pointer-events:none;z-index:0}
+.hero:after{content:none;position:absolute;right:31px;top:-77px;font-family:"Barlow Condensed",sans-serif;font-size:330px;line-height:1;font-weight:900;letter-spacing:-.09em;color:#31392c;pointer-events:none;z-index:0}
 .hero>*{position:relative;z-index:1}.eyebrow{color:var(--accent);font-weight:800;letter-spacing:.17em;font-size:12px}.hero h1{font-family:"Barlow Condensed",Impact,sans-serif;font-size:clamp(49px,7vw,92px);font-weight:800;letter-spacing:-.025em;text-transform:uppercase;line-height:.91;margin:20px 0 21px;max-width:750px}.hero p{font-size:15px;color:#d0d8c8;max-width:520px;line-height:1.65}.pills{margin-top:29px;gap:8px}.pill{border:1px solid #505848;background:#292f27;color:#e7eedf;padding:9px 12px;border-radius:3px;font-size:12px}
 .nav{background:#181b17;border:1px solid #32382e;border-radius:5px;padding:6px;margin:20px 0 32px;gap:5px;top:9px;box-shadow:0 7px 30px #0a0d0a50}
 .nav button{padding:13px 19px;border-radius:3px;color:#b9c3b1;font-size:13px;min-height:44px}
