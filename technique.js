@@ -15,17 +15,19 @@
     'Abducción en máquina o banda': {slug:'hip-abduction-machine',kind:'variant',warning:'Demostración con máquina; si usas banda, la ejecución cambia.'}
   };
   // Curated instructional videos: exact movement, no third-party video copying.
+  // Links below were checked against publicly identified video titles.
+  // YouTube may still block embedding on some devices; direct link stays available.
   const youtube = {
-    'Prensa inclinada (rango cómodo)': {id:'p5dCqF7wWUw',title:'Cómo usar la prensa de piernas · PureGym',note:'Ajusta el rango a tu tolerancia de rodilla; el video muestra uso general de la máquina.'},
-    'Patada de glúteo en polea': {id:'SqO-VUEak2M',title:'Cable Kickbacks · PureGym'},
-    'Curl de bíceps': {id:'AynDk444XZ4',title:'Dumbbell Bicep Curls · Whats Up Dude',note:'Demostración con mancuernas; ajusta el equipo a tu entrenamiento.'},
-    'Dead bug': {id:'bxn9FBrt4-A',title:'Dead Bug · NASM'},
-    'Remo con mancuerna apoyada': {id:'8rsNZElMd5I',title:'Dumbbell Row · The Gym Group'},
+    'Prensa inclinada (rango cómodo)': {id:'p5dCqF7wWUw',title:'How To Use The Leg Press Machine',note:'Utiliza únicamente un rango cómodo para la rodilla.'},
+    'Patada de glúteo en polea': {id:'SqO-VUEak2M',title:'How To Do Cable Kickbacks'},
+    'Curl de bíceps': {id:'XE_pHwbst04',title:'Bicep Curls — Dumbbell Form & Technique',note:'El tutorial utiliza mancuernas.'},
+    'Dead bug': {id:'bxn9FBrt4-A',title:'How to do a Dead Bug · NASM'},
+    'Remo con mancuerna apoyada': {id:'pYcpY20QaE8',title:'Single-Arm Dumbbell Row · Scott Herman',note:'Ajusta el apoyo al banco para tu variante.'},
     'Peso muerto rumano': {id:'7j-2w4-P14I',title:'Romanian Deadlift · Nuffield Health'},
-    'Extensión de cadera a 45° (énfasis glúteo)': {id:'Tv74XNO5RTQ',title:'Glute-focused 45-degree hip extension · Train with Erika',note:'Busca extensión desde la cadera; no hiperextiendas la espalda.'},
-    'Pull-through en polea': {id:'fbF4_pn_0xc',title:'Cable Pull Through · Live Lean TV'},
-    'Peso muerto rumano a una pierna asistido': {id:'6pEL3KxnlEo',title:'Single-Leg Romanian Deadlift · NASM',note:'Utiliza apoyo para mantener el equilibrio en esta variante.'},
-    'Press de hombros con mancuernas': {id:'qEwKCR5JCog',title:'Dumbbell Shoulder Press · ScottHermanFitness'}
+    'Extensión de cadera a 45° (énfasis glúteo)': {id:'rldDk_3id_A',title:'Glute Focused 45 Degree Back Extension · Jess Johnson'},
+    'Pull-through en polea': {id:'IU-ERkjTKXA',title:'How to properly perform cable pull through'},
+    'Press de hombros con mancuernas': {id:'qEwKCR5JCog',title:'How To Dumbbell Shoulder Press · Scott Herman'},
+    'Trotadora': {id:'56hogeADi5U',title:'Treadmill Running Technique · The Body Mechanic',note:'Si correr provoca dolor de rodilla, no continúes con el trote.'}
   };
   const queries = {
     'Prensa inclinada (rango cómodo)':'prensa inclinada ejercicio técnica rango cómodo',
