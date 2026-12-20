@@ -1,25 +1,28 @@
-# Mi rutina · Glúteos, piernas y espalda
+# LAUFIT
 
-Sitio web estático, adaptable a celular, para consultar la rutina de entrenamiento de 4–5 días, basada en el archivo `Rutina_5_dias_actualizada_perfil.xlsx`.
+App web de entrenamiento de **Laura Camargo**, con rutina de lunes a viernes centrada en glúteos, piernas, espalda y una introducción gradual a HYROX.
 
-## Contenido
+## Qué incluye
 
-- Vista semanal: lunes, martes, jueves y sábado, con viernes opcional.
-- Ejercicios agrupados en principales, superseries y circuitos, con series, repeticiones e indicaciones.
-- Perfil y preferencias: 26 años, 2 años de experiencia, prioridad de glúteos/piernas y espalda, sesiones hasta 80 min, sin extensiones de cuádriceps ni isquios en máquina.
-- Pautas de progresión de 8 semanas y cuidado de rodilla.
-- Registro de cargas, repeticiones, RIR, dolor y notas. Exportación CSV.
+- Vista semanal con sesiones **de lunes a viernes** y descanso el fin de semana.
+- Ejercicios por día, agrupados en fuerza, superseries y circuitos con sus series, repeticiones e indicaciones.
+- Introducción a HYROX: estaciones, distancias de referencia de competición y alternativas de aprendizaje moderado.
+- Demostraciones en video para ejercicios compatibles; enlaces a búsquedas externas cuando no haya video enlazado.
+- Consejos de recuperación, progresión y cuidado de la rodilla.
+- Perfil de Laura y registro de cargas, repeticiones, RIR, molestias y notas.
 
-## Ejecutar
+La introducción a HYROX no pretende reproducir una carrera oficial ni sustituir la enseñanza de técnica en persona. Si hay molestias de rodilla, no correr a través del dolor ni realizar movimientos que lo provoquen; consultar con fisioterapia/medicina deportiva si persisten, empeoran, o aparece hinchazón, bloqueo o inestabilidad.
 
-Basta con abrir `index.html` en el navegador. No requiere compilación, paquetes ni backend.
+## Sitio
 
-Para publicarlo como GitHub Pages: **Settings → Pages → Build and deployment → Deploy from a branch → main → /(root) → Save**. URL esperada: https://andfelsil98.github.io/gym-routines/
+https://andfelsil98.github.io/gym-routines/
 
-## Privacidad
+Se publica con GitHub Pages desde `main` y `/(root)`. No requiere compilación ni dependencias para ejecutar.
 
-Las marcas de ejercicios y registros de carga usan `localStorage`, es decir, solo se almacenan en ese navegador/dispositivo. No se sincronizan entre equipos, y no se envían a GitHub. Exporta CSV para guardar una copia.
+## Privacidad de registros
 
-## Precaución
+Las casillas y el registro de cargas se guardan solo en el `localStorage` del navegador. No se sincronizan entre dispositivos ni se suben a GitHub. Es posible exportar los registros en CSV.
 
-No entrenar atravesando dolor de rodilla. Retirar ejercicios que reproduzcan el dolor y buscar evaluación profesional si persiste, aumenta o se presenta inflamación, bloqueo o inestabilidad.
+## Referencia de estaciones HYROX
+
+https://hyrox.com/the-fitness-race/
