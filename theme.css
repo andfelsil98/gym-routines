@@ -37,3 +37,12 @@ body{background:var(--bg);color:var(--ink)}button,input,select,textarea{font-fam
 @media(max-width:700px){.shell{padding:12px 13px 96px}.hero{padding:28px 22px;min-height:0}.hero:after{font-size:180px;top:10px;right:7px}.hero h1{font-size:clamp(43px,12vw,66px);max-width:93%;margin:15px 0}.hero p{font-size:14px;max-width:95%}.pill{font-size:11px}.nav{margin:15px 0 26px;top:0}.nav button{padding:10px 13px;font-size:12px}.section-head h2{font-size:32px}.week{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.day-card{padding:15px;min-height:177px}.day-card h3{font-size:23px;margin:17px 0 10px}.day-card p{font-size:11px;line-height:1.4}.day-name{font-size:11px}.detail-intro{padding:18px}.detail-intro h3{font-size:27px}.block-header{padding:12px 13px}.exercise{padding:16px 12px;grid-template-columns:25px minmax(0,1fr) 67px;gap:9px}.exercise h4{font-size:15px}.exercise p{font-size:12px}.dose strong{font-size:20px}.dose small{font-size:11px;white-space:normal}.progress-grid{grid-template-columns:1fr}.info{padding:19px}.notice{padding:16px}.log-form{padding:15px}.technique-top h2{font-size:24px}}
 @media(max-width:360px){.week{grid-template-columns:1fr}.day-card{min-height:125px}.hero h1{font-size:43px}.nav button{padding:10px}}
 @media(prefers-reduced-motion:reduce){.day-card{transition:none}.day-card:not(.rest):hover{transform:none}}
+
+/* LAUFIT brand identity */
+.brand{display:inline-flex;align-items:center;gap:12px;margin-bottom:18px}
+.brand-mark{width:43px;height:43px;display:inline-flex;align-items:center;justify-content:center;background:var(--accent);color:#111811;font:900 25px/1 "Barlow Condensed",Impact,sans-serif;letter-spacing:-.11em;transform:skew(-5deg);border-radius:2px;padding-right:4px}
+.brand-mark span{font-size:18px;align-self:flex-end;margin-bottom:9px}
+.brand-name{font:900 31px/1 "Barlow Condensed",Impact,sans-serif;letter-spacing:.03em;color:#f5f7f0}
+.brand-dot{color:var(--accent)}
+.foot strong{color:var(--accent);letter-spacing:.07em}
+@media(max-width:700px){.brand{margin-bottom:14px}.brand-mark{width:38px;height:38px}.brand-name{font-size:27px}}
