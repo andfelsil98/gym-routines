@@ -136,3 +136,37 @@ body{overflow-x:clip}
 /* Keep one brand mark only. No secondary decorative logo. */
 .welcome-monogram{display:none!important}
 .technique-youtube{border:0;aspect-ratio:16/9;min-height:240px}
+
+/* Full viewport welcome — no redundant scrolling */
+html:has(.welcome-screen:not([hidden])){overflow:hidden!important;height:100%}
+body:has(.welcome-screen:not([hidden])){overflow:hidden!important;height:100dvh}
+.welcome-screen{position:fixed;inset:0;box-sizing:border-box;width:100%;height:100dvh;max-height:100dvh;overflow:hidden!important;padding:clamp(12px,3.5vh,35px) clamp(18px,5vw,60px);display:flex;align-items:center;justify-content:center}
+.welcome-inner{max-width:1000px;max-height:100%;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:clamp(6px,1.5vh,14px)}
+.welcome-brand{margin:0 0 clamp(8px,2vh,24px)}
+.welcome-eyebrow{margin:0}
+.welcome-screen h1{font-size:clamp(38px,min(7.2vw,10.2vh),96px);line-height:.94;margin:0;max-width:960px}
+.welcome-desc{margin:0;font-size:clamp(13px,1.7vw,18px);line-height:1.45}
+.welcome-pills{margin:clamp(3px,1vh,10px) 0;gap:8px}
+.welcome-enter{margin-top:clamp(4px,1vh,12px);padding:12px 18px;min-height:50px}
+.welcome-small{margin:0}
+@media(max-width:700px){
+ .welcome-screen{padding:clamp(12px,3vh,26px) 19px}
+ .welcome-inner{gap:clamp(5px,1.15vh,12px)}
+ .welcome-brand{margin:0 0 clamp(7px,2vh,18px)}
+ .welcome-screen h1{font-size:clamp(32px,min(10.6vw,8.5vh),62px);line-height:.97}
+ .welcome-screen .brand-name{font-size:26px}
+ .welcome-screen .brand-mark{width:37px;height:37px}
+ .welcome-desc{font-size:clamp(12px,3.4vw,15px)}
+ .welcome-pills{gap:5px}
+ .welcome-pills span{font-size:10px;padding:6px 8px}
+ .welcome-enter{min-height:46px;margin-top:3px}
+ .welcome-small{font-size:11px}
+}
+@media(max-height:600px){
+ .welcome-small{display:none}
+ .welcome-brand{margin-bottom:4px}
+ .welcome-screen h1{font-size:clamp(29px,7vh,56px)}
+ .welcome-pills{margin:2px 0}
+ .welcome-inner{gap:5px}
+ .welcome-enter{min-height:42px}
+}
