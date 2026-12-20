@@ -1,6 +1,7 @@
 (() => {
   'use strict';
-  // Verified against the exercise catalog at the pinned Git commit (127 clips).\n  const CDN = 'https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@723c84faac2cb6e09c3d3efda4e2b64753c3bd29/media/video/';
+  // Verified against the exercise catalog at the pinned Git commit (127 clips).
+  const CDN = 'https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@723c84faac2cb6e09c3d3efda4e2b64753c3bd29/media/video/';
   // Only use actual exercise slugs from the source library; variants must be labeled.
   const clips = {
     'Hip thrust con barra': ['barbell-hip-thrust', 'exact'],
@@ -42,7 +43,8 @@
   function close() {
     const video = dialog.querySelector('video');
     if (video) { video.pause(); video.removeAttribute('src'); video.load(); }
-    dialog.close();
+    if (typeof dialog.close === 'function') dialog.close();
+    else dialog.removeAttribute('open');
   }
   dialog.querySelector('.technique-close').addEventListener('click', close);
   dialog.addEventListener('click', (e) => { if (e.target === dialog) close(); });
@@ -92,7 +94,10 @@
     external.rel = 'noopener noreferrer';
     external.textContent = 'Buscar más demostraciones ↗';
     source.append(external);
-    if (!dialog.open) dialog.showModal();
+    if (!dialog.open) {
+      if (typeof dialog.showModal === 'function') dialog.showModal();
+      else dialog.setAttribute('open', '');
+    }
   }
   const container = document.getElementById('sessionContent');
   function enhance() {
