@@ -9,17 +9,17 @@ const ROUTINE_DATA = {
     },
     {
       "day": "Martes",
-      "session": "Espalda + HYROX técnico",
-      "focus": "Espalda, hombros y primeras técnicas de SkiErg",
-      "format": "Superseries + técnica · 65–80 min",
-      "cardio": "SkiErg técnico 6–8 min, sin competir"
+      "session": "Espalda + resistencia funcional",
+      "focus": "Espalda y acondicionamiento con mancuernas, sin máquinas especiales",
+      "format": "Superseries + técnica · 60–75 min",
+      "cardio": "Caminata en trotadora opcional 5–8 min si no hay dolor"
     },
     {
       "day": "Miércoles",
-      "session": "HYROX · Primeros pasos",
-      "focus": "Resistencia, estaciones, agarre y transiciones a baja intensidad",
-      "format": "Circuito introductorio · 45–60 min",
-      "cardio": "Trotadora suave y sin dolor; caminar si correr molesta"
+      "session": "HYROX adaptado · Base",
+      "focus": "Resistencia y transiciones con equipamiento habitual",
+      "format": "Circuito moderado · 40–60 min",
+      "cardio": "Trotadora o caminata, solo según tolerancia"
     },
     {
       "day": "Jueves",
@@ -125,51 +125,51 @@ const ROUTINE_DATA = {
     },
     {
       "day": "Martes",
-      "block": "D · Técnica HYROX",
-      "name": "SkiErg (técnica)",
-      "sets": 1,
-      "reps": "6–8 min",
-      "notes": "Remadas controladas a intensidad suave; aprender el patrón de brazos y cadera. Si no hay SkiErg, usar remo ergómetro."
-    },
-    {
-      "day": "Miércoles",
-      "block": "A · Técnica HYROX",
-      "name": "Remo ergómetro",
+      "block": "D · Acondicionamiento",
+      "name": "Farmer's carry (mancuernas)",
       "sets": 2,
-      "reps": "250 m",
-      "notes": "Es una práctica abreviada, no una distancia de carrera. Técnica fluida; descanso 60–90 s."
+      "reps": "25–30 m",
+      "notes": "Carga ligera, caminar erguida y respirar con normalidad. Descansar 60–90 s entre recorridos."
     },
     {
       "day": "Miércoles",
-      "block": "B · Circuito técnico",
+      "block": "A · Calentamiento",
+      "name": "Trotadora",
+      "sets": 1,
+      "reps": "5–8 min",
+      "notes": "Caminar a ritmo fácil; trotar solo si no aparece dolor."
+    },
+    {
+      "day": "Miércoles",
+      "block": "B · Circuito adaptado",
       "name": "Farmer's carry (mancuernas)",
       "sets": 3,
-      "reps": "30–40 m",
-      "notes": "Dos mancuernas ligeras; caminar erguida, abdomen activo, sin inclinar el tronco."
+      "reps": "25–40 m",
+      "notes": "Cargar mancuernas ligeras; caminar 30–40 m con espalda erguida. Descanso 60–90 s por ronda."
     },
     {
       "day": "Miércoles",
-      "block": "B · Circuito técnico",
-      "name": "Sled pull (arrastre de trineo)",
+      "block": "B · Circuito adaptado",
+      "name": "Remo con mancuerna apoyada",
       "sets": 3,
-      "reps": "10–15 m",
-      "notes": "Carga ligera y segura. Priorizar control del tronco y técnica; si no hay trineo, hacer remo de pie con polea sin forzar."
+      "reps": "10 por lado",
+      "notes": "Una mano y una rodilla o apoyo de pecho en banco; espalda neutra. Sin girar el tronco."
     },
     {
       "day": "Miércoles",
-      "block": "B · Circuito técnico",
-      "name": "SkiErg (técnica)",
-      "sets": 3,
-      "reps": "90 s",
-      "notes": "Ritmo suave, descansando 60–90 s al terminar cada ronda. Alternativa: remo ergómetro."
+      "block": "B · Circuito adaptado",
+      "name": "Press de hombros con mancuernas",
+      "sets": 2,
+      "reps": "10–12",
+      "notes": "Poco peso; sin arquear la zona lumbar. No es una estación oficial de HYROX, es preparación general."
     },
     {
       "day": "Miércoles",
-      "block": "C · Carrera controlada",
+      "block": "C · Resistencia suave",
       "name": "Trotadora",
       "sets": 1,
       "reps": "8–12 min",
-      "notes": "Alternar trote cómodo y caminata si no hay dolor; si aparece molestia de rodilla, parar de correr y optar por caminar suave o remo."
+      "notes": "Alternar trote fácil y caminata. Si correr causa dolor, caminar o finalizar; evitar intervalos intensos."
     },
     {
       "day": "Jueves",
@@ -313,7 +313,7 @@ const ROUTINE_DATA = {
   "guidance": [
     {
       "key": "Semana de entrenamiento",
-      "value": "Lunes: pierna/glúteos. Martes: espalda + SkiErg. Miércoles: HYROX introductorio suave. Jueves: glúteos/cadena posterior. Viernes: glúteos + espalda y final funcional. Sábado y domingo: descanso."
+      "value": "Lunes: pierna/glúteos. Martes: espalda + cargas transportadas. Miércoles: HYROX introductorio suave. Jueves: glúteos/cadena posterior. Viernes: glúteos + espalda y final funcional. Sábado y domingo: descanso."
     },
     {
       "key": "Aprender HYROX sin competir",
@@ -329,7 +329,7 @@ const ROUTINE_DATA = {
     },
     {
       "key": "Equipo",
-      "value": "SkiErg, remo ergómetro y trineo son opciones si el gimnasio los tiene. El farmer's carry se puede hacer con mancuernas. Si falta equipo, usar las alternativas indicadas."
+      "value": "Solo se requieren mancuernas, banco, polea o máquinas habituales de fuerza y trotadora. Las estaciones específicas de competición son información de referencia, no ejercicios obligatorios."
     },
     {
       "key": "Calentamiento",
@@ -369,26 +369,26 @@ const ROUTINE_DATA = {
     }
   ],
   "hyrox": {
-    "intro": "HYROX combina carrera y ocho estaciones funcionales. En LAUFIT aprendemos sus movimientos sin intentar las distancias ni cargas de competición; la prioridad es la técnica y la tolerancia de rodilla.",
+    "intro": "HYROX combina carrera y estaciones funcionales. Aquí aprendemos una base híbrida con mancuernas, banco y trotadora, sin depender de SkiErg, trineos ni otras máquinas especializadas. Estas adaptaciones no reproducen literalmente la competición.",
     "source": "https://hyrox.com/the-fitness-race/",
     "stations": [
       {
         "name": "SkiErg",
         "race": "1.000 m",
-        "learn": "Técnica de 90 segundos a 8 minutos, suave.",
-        "status": "Practicar"
+        "learn": "Solo referencia: no se requiere SkiErg en la rutina. Trabajamos espalda y resistencia con remo con mancuerna.",
+        "status": "Conocer"
       },
       {
         "name": "Sled Push",
         "race": "50 m",
-        "learn": "Por ahora observar y aprender; carga e impacto sobre rodilla pueden resultar molestos.",
-        "status": "Pendiente"
+        "learn": "Estación oficial que no incorporamos ahora: requiere trineo y puede exigir mucho a la rodilla.",
+        "status": "Más adelante"
       },
       {
         "name": "Sled Pull",
         "race": "50 m",
-        "learn": "10–15 m de arrastre ligero si se controla la postura.",
-        "status": "Practicar"
+        "learn": "No necesitas trineo. En LAUFIT trabajamos agarre y espalda con mancuernas, sin simular el arrastre.",
+        "status": "Conocer"
       },
       {
         "name": "Burpee Broad Jumps",
@@ -399,8 +399,8 @@ const ROUTINE_DATA = {
       {
         "name": "Rowing",
         "race": "1.000 m",
-        "learn": "Remo de 250 m a ritmo cómodo.",
-        "status": "Practicar"
+        "learn": "No requiere remo ergómetro para empezar. Practica resistencia en trotadora y tracción de fuerza.",
+        "status": "Conocer"
       },
       {
         "name": "Farmer's Carry",
@@ -428,7 +428,7 @@ const ROUTINE_DATA = {
       },
       {
         "key": "Cuando resulte cómodo",
-        "value": "Alargar un poco un tramo de remo o un carry, sin aumentar todo a la vez. El objetivo es consistencia, no velocidad."
+        "value": "Alargar un poco un tramo de caminata o un carry, sin aumentar todo a la vez. El objetivo es consistencia, no velocidad."
       },
       {
         "key": "Más adelante",
