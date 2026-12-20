@@ -15,29 +15,23 @@
     'Remo con pecho apoyado': {slug:'chest-supported-dumbbell-row',kind:'variant',warning:'Esta referencia usa mancuernas y banco con apoyo del pecho.'},
     'Puente de glúteos / hip thrust (variante)': {slug:'bodyweight-glute-bridge',kind:'variant',warning:'Muestra puente de glúteos sin peso, NO hip thrust en banco.'}
   };
+  // Curated instructional videos: exact movement, no third-party video copying.
+  const youtube = {
+    'Patada de glúteo en polea': {id:'SqO-VUEak2M',title:'Cable Kickbacks · PureGym'},
+    'Peso muerto rumano': {id:'7j-2w4-P14I',title:'Romanian Deadlift · Nuffield Health'},
+    'Frog pumps': {id:'7-M-HpCVIkA',title:'Frog Pumps · FITBODY'},
+    'Pull-through en polea': {id:'fbF4_pn_0xc',title:'Cable Pull Through · Live Lean TV'},
+    'Peso muerto rumano a una pierna asistido': {id:'6pEL3KxnlEo',title:'Single-Leg Romanian Deadlift · NASM',note:'El tutorial es unilateral. Utiliza apoyo para mantener el equilibrio en la variante de la rutina.'},
+    'Press de hombros con mancuernas': {id:'qEwKCR5JCog',title:'Dumbbell Shoulder Press · ScottHermanFitness'}
+  };
   const queries = {
-    'Hip thrust con barra':'barbell hip thrust woman proper form',
-    'Prensa inclinada (rango cómodo)':'45 degree leg press woman proper form',
-    'Abducción en máquina':'hip abduction machine woman exercise',
-    'Patada de glúteo en polea':'cable glute kickback woman proper form',
-    'Jalón al pecho':'lat pulldown woman correct form',
-    'Elevaciones laterales':'dumbbell lateral raise woman technique',
-    'Remo sentado':'seated cable row woman technique',
-    'Curl de bíceps':'biceps curl woman standing proper form',
-    'Face pull':'cable face pull woman proper form',
-    'SkiErg (técnica)':'skierg technique woman beginner',
-    'Remo ergómetro':'rowing machine technique woman beginner',
-    "Farmer's carry (mancuernas)":'dumbbell farmers carry woman proper form',
-    'Sled pull (arrastre de trineo)':'hyrox sled pull technique woman',
-    'Trotadora':'treadmill running form woman beginner',
-    'Peso muerto rumano':'romanian deadlift woman correct technique',
-    'Extensión de cadera a 45° (énfasis glúteo)':'45 degree glute back extension woman form',
-    'Pull-through en polea':'cable pull through woman technique',
-    'Puente de glúteos / hip thrust (variante)':'glute bridge woman technique',
-    'Peso muerto rumano a una pierna asistido':'supported single leg romanian deadlift woman',
-    'Frog pumps':'frog pumps woman correct form',
-    'Abducción en máquina o banda':'seated hip abduction machine woman',
-    'Remo con pecho apoyado':'chest supported dumbbell row woman',
+    'Prensa inclinada (rango cómodo)':'prensa inclinada ejercicio técnica rango cómodo',
+    'Curl de bíceps':'curl bíceps de pie técnica',
+    'Trotadora':'técnica correr caminadora principiante',
+    'Extensión de cadera a 45° (énfasis glúteo)':'hiperextensión 45 grados énfasis glúteos técnica',
+    'Remo con mancuerna apoyada':'remo mancuerna una mano apoyada banco técnica',
+    'Abducción en máquina o banda':'abducción cadera máquina técnica',
+    'Puente de glúteos / hip thrust (variante)':'puente glúteos suelo técnica'
   };
   const dialog = document.createElement('dialog');
   dialog.className='technique-dialog';
@@ -50,13 +44,14 @@
   function close(){
     const video=dialog.querySelector('video');
     if(video){video.pause();video.removeAttribute('src');video.load()}
+    const iframe=dialog.querySelector('iframe');if(iframe)iframe.removeAttribute('src');
     if(typeof dialog.close==='function')dialog.close();else dialog.removeAttribute('open');
   }
   dialog.querySelector('.technique-close').addEventListener('click',close);
   dialog.addEventListener('click',e=>{if(e.target===dialog)close()});
   dialog.addEventListener('cancel',e=>{e.preventDefault();close()});
   function linkFor(name){
-    return 'https://www.youtube.com/results?search_query='+encodeURIComponent(queries[name]||(name+' woman exercise proper form'));
+    return 'https://www.youtube.com/results?search_query='+encodeURIComponent(queries[name]||(name+' técnica correcta ejercicio'));
   }
   function addLink(textContent,url){
     const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=textContent;
@@ -68,20 +63,30 @@
   function show(name,notes){
     dialog.querySelector('#technique-name').textContent=name;
     player.replaceChildren();source.replaceChildren();description.replaceChildren();
-    const match=videos[name];
+    const match=videos[name],yt=youtube[name];
     if(match){
       const video=document.createElement('video');
       video.className='technique-video';video.src=BASE+match.slug+'.mp4';video.controls=true;video.loop=true;video.muted=true;video.autoplay=true;video.playsInline=true;video.preload='metadata';
       video.setAttribute('aria-label','Demostración de '+name);
-      video.onerror=()=>{player.replaceChildren();notice('La demostración no está disponible en este momento. Usa el enlace para ver ejemplos con una entrenadora.')};
+      video.onerror=()=>{player.replaceChildren();notice('La demostración no está disponible en este momento. Abre el enlace de tutoriales para ver otra demostración.')};
       player.append(video);
       const pill=document.createElement('span');pill.className='technique-kind '+(match.kind==='exact'?'technique-exact':'technique-variant');pill.textContent=match.kind==='exact'?'Ejercicio identificado':'Variante de referencia';source.append(pill);
       if(match.warning){const p=document.createElement('p');p.className='technique-warning';p.textContent=match.warning;description.append(p)}
+    }else if(yt){
+      const frame=document.createElement('iframe');
+      frame.className='technique-video technique-youtube';
+      frame.src='https://www.youtube-nocookie.com/embed/'+yt.id+'?rel=0';
+      frame.title=yt.title;frame.loading='lazy';frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      frame.setAttribute('allowfullscreen','');
+      player.append(frame);
+      const pill=document.createElement('span');pill.className='technique-kind';pill.textContent='Tutorial de YouTube';source.append(pill);
+      if(yt.note){const extra=document.createElement('p');extra.className='technique-warning';extra.textContent=yt.note;description.append(extra)}
+      addLink('Abrir tutorial en YouTube ↗','https://www.youtube.com/watch?v='+yt.id);
     }else{
-      notice('Todavía no hay un video integrado que corresponda con precisión a esta variante. En lugar de mostrar un ejercicio distinto, te dejamos una búsqueda específica con demostraciones de mujeres.');
+      notice('Todavía no hay un video integrado de esta variante. Puedes consultar tutoriales externos desde el enlace inferior.');
     }
     const p=document.createElement('p');p.textContent=notes||'';description.append(p);
-    addLink('Ver demostraciones con mujeres ↗',linkFor(name));
+    addLink('Ver otros tutoriales ↗',linkFor(name));
     if(!dialog.open){if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','')}
   }
   const container=document.getElementById('sessionContent');
@@ -93,7 +98,7 @@
       const name=title.textContent.trim();
       const btn=document.createElement('button');btn.type='button';btn.className='technique-trigger';
       btn.setAttribute('aria-label','Ver técnica de '+name);
-      btn.textContent=videos[name]?'▶ Ver técnica':'↗ Buscar técnica';
+      btn.textContent=(videos[name]||youtube[name])?'▶ Ver técnica':'↗ Más tutoriales';
       btn.addEventListener('click',()=>show(name,row.querySelector('p')?.textContent||''));
       title.parentElement.append(btn);
     })
