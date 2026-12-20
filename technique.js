@@ -10,16 +10,21 @@
     'Elevaciones laterales': {slug:'dumbbell-lateral-raise',kind:'variant',warning:'Esta demostración utiliza mancuernas. Verifica que sea la variante que harás.'},
     'Remo sentado': {slug:'seated-cable-row',kind:'variant',warning:'Demostración de remo sentado en polea. Si usas otra máquina, el movimiento puede variar.'},
     'Face pull': {slug:'cable-face-pull',kind:'exact'},
-    'Remo ergómetro': {slug:'concept-2-rowing-machine',kind:'exact'},
-    "Farmer's carry (mancuernas)": {slug:'farmers-walk',kind:'exact'},
     'Remo con pecho apoyado': {slug:'chest-supported-dumbbell-row',kind:'variant',warning:'Esta referencia usa mancuernas y banco con apoyo del pecho.'},
-    'Puente de glúteos / hip thrust (variante)': {slug:'bodyweight-glute-bridge',kind:'variant',warning:'Muestra puente de glúteos sin peso, NO hip thrust en banco.'}
+    'Puente de glúteos / hip thrust (variante)': {slug:'bodyweight-glute-bridge',kind:'variant',warning:'Muestra puente de glúteos en suelo, no hip thrust con banco.'},
+    'Abducción en máquina o banda': {slug:'hip-abduction-machine',kind:'variant',warning:'Demostración con máquina; si usas banda, la ejecución cambia.'}
   };
   // Curated instructional videos: exact movement, no third-party video copying.
   const youtube = {
+    'Prensa inclinada (rango cómodo)': {id:'p5dCqF7wWUw',title:'Cómo usar la prensa de piernas · PureGym',note:'Ajusta el rango a tu tolerancia de rodilla; el video muestra uso general de la máquina.'},
     'Patada de glúteo en polea': {id:'SqO-VUEak2M',title:'Cable Kickbacks · PureGym'},
+    'Curl de bíceps': {id:'AynDk444XZ4',title:'Dumbbell Bicep Curls · Whats Up Dude',note:'Demostración con mancuernas; ajusta el equipo a tu entrenamiento.'},
+    'Dead bug': {id:'bxn9FBrt4-A',title:'Dead Bug · NASM'},
+    'Remo con mancuerna apoyada': {id:'8rsNZElMd5I',title:'Dumbbell Row · The Gym Group'},
     'Peso muerto rumano': {id:'7j-2w4-P14I',title:'Romanian Deadlift · Nuffield Health'},
-    'Peso muerto rumano a una pierna asistido': {id:'6pEL3KxnlEo',title:'Single-Leg Romanian Deadlift · NASM',note:'El tutorial es unilateral. Utiliza apoyo para mantener el equilibrio en la variante de la rutina.'},
+    'Extensión de cadera a 45° (énfasis glúteo)': {id:'Tv74XNO5RTQ',title:'Glute-focused 45-degree hip extension · Train with Erika',note:'Busca extensión desde la cadera; no hiperextiendas la espalda.'},
+    'Pull-through en polea': {id:'fbF4_pn_0xc',title:'Cable Pull Through · Live Lean TV'},
+    'Peso muerto rumano a una pierna asistido': {id:'6pEL3KxnlEo',title:'Single-Leg Romanian Deadlift · NASM',note:'Utiliza apoyo para mantener el equilibrio en esta variante.'},
     'Press de hombros con mancuernas': {id:'qEwKCR5JCog',title:'Dumbbell Shoulder Press · ScottHermanFitness'}
   };
   const queries = {
