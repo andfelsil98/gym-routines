@@ -30,8 +30,8 @@ const ROUTINE_DATA = {
     },
     {
       "day": "Viernes",
-      "session": "Glúteos + espalda ligero",
-      "focus": "Sesión corta de estímulo complementario, sin circuito largo",
+      "session": "Glúteos + espalda ligera",
+      "focus": "Sesión corta y controlada; priorizar recuperación",
       "format": "Fuerza accesoria · 35–50 min",
       "cardio": "No obligatorio; recuperación para el fin de semana"
     },
@@ -205,7 +205,7 @@ const ROUTINE_DATA = {
     },
     {
       "day": "Viernes",
-      "block": "C · Circuito",
+      "block": "B · Accesorio",
       "name": "Abducción en máquina o banda",
       "sets": 2,
       "reps": "15-20",
@@ -213,7 +213,7 @@ const ROUTINE_DATA = {
     },
     {
       "day": "Viernes",
-      "block": "D · Espalda",
+      "block": "C · Espalda",
       "name": "Remo con pecho apoyado",
       "sets": 2,
       "reps": "10–12",
