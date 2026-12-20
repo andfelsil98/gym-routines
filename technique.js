@@ -19,8 +19,6 @@
   const youtube = {
     'Patada de glúteo en polea': {id:'SqO-VUEak2M',title:'Cable Kickbacks · PureGym'},
     'Peso muerto rumano': {id:'7j-2w4-P14I',title:'Romanian Deadlift · Nuffield Health'},
-    'Frog pumps': {id:'7-M-HpCVIkA',title:'Frog Pumps · FITBODY'},
-    'Pull-through en polea': {id:'fbF4_pn_0xc',title:'Cable Pull Through · Live Lean TV'},
     'Peso muerto rumano a una pierna asistido': {id:'6pEL3KxnlEo',title:'Single-Leg Romanian Deadlift · NASM',note:'El tutorial es unilateral. Utiliza apoyo para mantener el equilibrio en la variante de la rutina.'},
     'Press de hombros con mancuernas': {id:'qEwKCR5JCog',title:'Dumbbell Shoulder Press · ScottHermanFitness'}
   };
