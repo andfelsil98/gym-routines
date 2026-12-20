@@ -9,15 +9,15 @@ const ROUTINE_DATA = {
     },
     {
       "day": "Martes",
-      "session": "Espalda + resistencia funcional",
-      "focus": "Espalda y acondicionamiento con mancuernas, sin máquinas especiales",
-      "format": "Superseries + técnica · 60–75 min",
+      "session": "Espalda + hombros",
+      "focus": "Espalda dominante y hombros, con técnica controlada",
+      "format": "Superseries · 55–70 min",
       "cardio": "Caminata en trotadora opcional 5–8 min si no hay dolor"
     },
     {
       "day": "Miércoles",
-      "session": "HYROX adaptado · Base",
-      "focus": "Resistencia y transiciones con equipamiento habitual",
+      "session": "Híbrido · Resistencia base",
+      "focus": "Trotadora, core, espalda y acondicionamiento de baja carga",
       "format": "Circuito moderado · 40–60 min",
       "cardio": "Trotadora o caminata, solo según tolerancia"
     },
@@ -30,10 +30,10 @@ const ROUTINE_DATA = {
     },
     {
       "day": "Viernes",
-      "session": "Pierna + espalda + HYROX",
-      "focus": "Complemento de glúteos y circuito ligero de capacidad funcional",
-      "format": "Fuerza + circuito · 65–80 min",
-      "cardio": "Intervalos cortos en trotadora solo si se toleran"
+      "session": "Glúteos + espalda ligero",
+      "focus": "Sesión corta de estímulo complementario, sin circuito largo",
+      "format": "Fuerza accesoria · 35–50 min",
+      "cardio": "No obligatorio; recuperación para el fin de semana"
     },
     {
       "day": "Sábado",
@@ -124,14 +124,6 @@ const ROUTINE_DATA = {
       "notes": "Deltoide posterior y control escapular."
     },
     {
-      "day": "Martes",
-      "block": "D · Acondicionamiento",
-      "name": "Farmer's carry (mancuernas)",
-      "sets": 2,
-      "reps": "25–30 m",
-      "notes": "Carga ligera, caminar erguida y respirar con normalidad. Descansar 60–90 s entre recorridos."
-    },
-    {
       "day": "Miércoles",
       "block": "A · Calentamiento",
       "name": "Trotadora",
@@ -142,10 +134,10 @@ const ROUTINE_DATA = {
     {
       "day": "Miércoles",
       "block": "B · Circuito adaptado",
-      "name": "Farmer's carry (mancuernas)",
-      "sets": 3,
-      "reps": "25–40 m",
-      "notes": "Cargar mancuernas ligeras; caminar 30–40 m con espalda erguida. Descanso 60–90 s por ronda."
+      "name": "Dead bug",
+      "sets": 2,
+      "reps": "8–10 por lado",
+      "notes": "Controlar la respiración y la zona lumbar. Movimiento lento; descansar 45–60 s. No es una estación HYROX, complementa la estabilidad."
     },
     {
       "day": "Miércoles",
@@ -213,25 +205,9 @@ const ROUTINE_DATA = {
     },
     {
       "day": "Viernes",
-      "block": "B · Fuerza cadera",
-      "name": "Peso muerto rumano a una pierna asistido",
-      "sets": 3,
-      "reps": "8-10 por lado",
-      "notes": "Apoyarse para equilibrio; rango controlado. Si hay molestias, sustituir por pull-through."
-    },
-    {
-      "day": "Viernes",
-      "block": "C · Circuito",
-      "name": "Frog pumps",
-      "sets": 3,
-      "reps": "20",
-      "notes": "Pausa breve arriba; control."
-    },
-    {
-      "day": "Viernes",
       "block": "C · Circuito",
       "name": "Abducción en máquina o banda",
-      "sets": 3,
+      "sets": 2,
       "reps": "15-20",
       "notes": "Sin impulso."
     },
@@ -239,25 +215,9 @@ const ROUTINE_DATA = {
       "day": "Viernes",
       "block": "D · Espalda",
       "name": "Remo con pecho apoyado",
-      "sets": 3,
+      "sets": 2,
       "reps": "10–12",
       "notes": "Técnica estable, carga moderada; sin impulso."
-    },
-    {
-      "day": "Viernes",
-      "block": "E · HYROX fácil",
-      "name": "Farmer's carry (mancuernas)",
-      "sets": 2,
-      "reps": "30 m",
-      "notes": "Cargas cómodas, postura alta. Descansar entre recorridos."
-    },
-    {
-      "day": "Viernes",
-      "block": "F · Cardio opcional",
-      "name": "Trotadora",
-      "sets": 1,
-      "reps": "8–12 min",
-      "notes": "Solo si no hay dolor; trote fácil o caminata, sin intervalos intensos."
     }
   ],
   "profile": [
@@ -313,7 +273,7 @@ const ROUTINE_DATA = {
   "guidance": [
     {
       "key": "Semana de entrenamiento",
-      "value": "Lunes: pierna/glúteos. Martes: espalda + cargas transportadas. Miércoles: HYROX introductorio suave. Jueves: glúteos/cadena posterior. Viernes: glúteos + espalda y final funcional. Sábado y domingo: descanso."
+      "value": "Lunes: pierna/glúteos. Martes: espalda y hombros. Miércoles: HYROX introductorio suave. Jueves: glúteos/cadena posterior. Viernes: glúteos y espalda ligera. Sábado y domingo: descanso."
     },
     {
       "key": "Aprender HYROX sin competir",
@@ -405,8 +365,8 @@ const ROUTINE_DATA = {
       {
         "name": "Farmer's Carry",
         "race": "200 m",
-        "learn": "30–40 m con mancuernas ligeras.",
-        "status": "Practicar"
+        "learn": "Es parte de la competición oficial, pero no está programado porque Laura prefiere otros ejercicios. Se trabaja resistencia con caminata y core.",
+        "status": "Conocer"
       },
       {
         "name": "Sandbag Lunges",
@@ -428,7 +388,7 @@ const ROUTINE_DATA = {
       },
       {
         "key": "Cuando resulte cómodo",
-        "value": "Alargar un poco un tramo de caminata o un carry, sin aumentar todo a la vez. El objetivo es consistencia, no velocidad."
+        "value": "Alargar un poco un tramo de caminata o una serie de técnica, sin aumentar todo a la vez. El objetivo es consistencia, no velocidad."
       },
       {
         "key": "Más adelante",
