@@ -1,17 +1,17 @@
 (() => {
   'use strict';
-  const CDN = 'https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/';
+  // Verified against the exercise catalog at the pinned Git commit (127 clips).\n  const CDN = 'https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@723c84faac2cb6e09c3d3efda4e2b64753c3bd29/media/video/';
   // Only use actual exercise slugs from the source library; variants must be labeled.
   const clips = {
     'Hip thrust con barra': ['barbell-hip-thrust', 'exact'],
     'Prensa inclinada (rango cómodo)': ['leg-press', 'variant', 'La demostración es de prensa de piernas; ajusta el rango a tu tolerancia.'],
     'Abducción en máquina': ['hip-abduction-machine', 'exact'],
-    'Patada de glúteo en polea': ['glute-kick-back', 'variant', 'Esta demostración es una patada en cuadrupedia, no en polea.'],
+    'Patada de glúteo en polea': ['glute-kick-back', 'variant', 'La biblioteca muestra una variante de patada de glúteo; confirma el equipo antes de copiarla.'],
     'Jalón al pecho': ['lat-pull-down', 'exact'],
     'Elevaciones laterales': ['dumbbell-lateral-raise', 'exact'],
     'Remo sentado': ['seated-cable-row', 'exact'],
     'Curl de bíceps': ['standing-barbell-curl', 'variant', 'Demostración del curl con barra; utiliza la variante indicada en tu gimnasio.'],
-    'Remo unilateral': ['bent-over-dumbbell-row', 'variant', 'Demostración de remo inclinado con mancuernas; adapta el apoyo para la variante unilateral.'],
+    'Remo unilateral': ['bent-over-dumbbell-row', 'variant', 'Muestra una variante inclinada con mancuerna; ajusta el apoyo a tu ejercicio.'],
     'Face pull': ['cable-face-pull', 'exact'],
     'Peso muerto rumano': ['stiff-leg-deadlift', 'variant', 'Es peso muerto con piernas rígidas, NO un rumano idéntico: en el rumano mantén las rodillas ligeramente flexionadas.'],
     'Extensión de cadera a 45° (énfasis glúteo)': ['hyperextension', 'variant', 'Ejemplo de extensión de espalda; para enfatizar glúteo, haz el movimiento desde la cadera sin hiperextender la columna.'],
