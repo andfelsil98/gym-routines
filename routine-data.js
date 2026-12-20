@@ -2,51 +2,51 @@ const ROUTINE_DATA = {
   "summary": [
     {
       "day": "Lunes",
-      "session": "Glúteos + cuádriceps tolerable",
-      "focus": "Hipertrofia con control de carga en rodilla",
-      "format": "Fuerza + superserie de accesorios",
-      "cardio": "No programado"
+      "session": "Glúteos + pierna",
+      "focus": "Fuerza de glúteos y trabajo de pierna en rango cómodo",
+      "format": "Fuerza + superseries · 60–75 min",
+      "cardio": "Calentamiento suave. Sin carrera obligatoria"
     },
     {
       "day": "Martes",
-      "session": "Espalda + hombros + bíceps",
-      "focus": "Tren superior; espalda dominante",
-      "format": "Superseries",
-      "cardio": "10-15 min suaves opcionales"
+      "session": "Espalda + HYROX técnico",
+      "focus": "Espalda, hombros y primeras técnicas de SkiErg",
+      "format": "Superseries + técnica · 65–80 min",
+      "cardio": "SkiErg técnico 6–8 min, sin competir"
     },
     {
       "day": "Miércoles",
-      "session": "Descanso / movilidad",
-      "focus": "Recuperación",
-      "format": "Actividad ligera",
-      "cardio": "—"
+      "session": "HYROX · Primeros pasos",
+      "focus": "Resistencia, estaciones, agarre y transiciones a baja intensidad",
+      "format": "Circuito introductorio · 45–60 min",
+      "cardio": "Trotadora suave y sin dolor; caminar si correr molesta"
     },
     {
       "day": "Jueves",
-      "session": "Glúteos + femorales",
-      "focus": "Cadena posterior; énfasis en cadera",
-      "format": "Fuerza + superseries",
-      "cardio": "No programado"
+      "session": "Glúteos + cadena posterior",
+      "focus": "Bisagra de cadera, femorales sin máquina y glúteos",
+      "format": "Fuerza + superseries · 60–75 min",
+      "cardio": "Sin cardio intenso adicional"
     },
     {
       "day": "Viernes",
-      "session": "Espalda + brazos + abdomen (opcional)",
-      "focus": "Segundo estímulo de espalda",
-      "format": "Superseries + abdomen",
-      "cardio": "15-20 min suaves/moderados si no duele"
+      "session": "Pierna + espalda + HYROX",
+      "focus": "Complemento de glúteos y circuito ligero de capacidad funcional",
+      "format": "Fuerza + circuito · 65–80 min",
+      "cardio": "Intervalos cortos en trotadora solo si se toleran"
     },
     {
       "day": "Sábado",
-      "session": "Pierna + glúteos",
-      "focus": "Volumen complementario, sin forzar rodilla",
-      "format": "Fuerza + circuito final controlado",
-      "cardio": "Opcional 10-20 min suave si no duele"
+      "session": "Descanso",
+      "focus": "Recuperación y descanso activo opcional",
+      "format": "Libre",
+      "cardio": "—"
     },
     {
       "day": "Domingo",
       "session": "Descanso",
       "focus": "Recuperación",
-      "format": "Descanso",
+      "format": "Libre",
       "cardio": "—"
     }
   ],
@@ -118,18 +118,58 @@ const ROUTINE_DATA = {
     {
       "day": "Martes",
       "block": "C · Superserie",
-      "name": "Remo unilateral",
-      "sets": 2,
-      "reps": "10-12 por lado",
-      "notes": "Tronco estable; no girar para mover la carga."
-    },
-    {
-      "day": "Martes",
-      "block": "C · Superserie",
       "name": "Face pull",
       "sets": 2,
       "reps": "12-15",
       "notes": "Deltoide posterior y control escapular."
+    },
+    {
+      "day": "Martes",
+      "block": "D · Técnica HYROX",
+      "name": "SkiErg (técnica)",
+      "sets": 1,
+      "reps": "6–8 min",
+      "notes": "Remadas controladas a intensidad suave; aprender el patrón de brazos y cadera. Si no hay SkiErg, usar remo ergómetro."
+    },
+    {
+      "day": "Miércoles",
+      "block": "A · Técnica HYROX",
+      "name": "Remo ergómetro",
+      "sets": 2,
+      "reps": "250 m",
+      "notes": "Es una práctica abreviada, no una distancia de carrera. Técnica fluida; descanso 60–90 s."
+    },
+    {
+      "day": "Miércoles",
+      "block": "B · Circuito técnico",
+      "name": "Farmer's carry (mancuernas)",
+      "sets": 3,
+      "reps": "30–40 m",
+      "notes": "Dos mancuernas ligeras; caminar erguida, abdomen activo, sin inclinar el tronco."
+    },
+    {
+      "day": "Miércoles",
+      "block": "B · Circuito técnico",
+      "name": "Sled pull (arrastre de trineo)",
+      "sets": 3,
+      "reps": "10–15 m",
+      "notes": "Carga ligera y segura. Priorizar control del tronco y técnica; si no hay trineo, hacer remo de pie con polea sin forzar."
+    },
+    {
+      "day": "Miércoles",
+      "block": "B · Circuito técnico",
+      "name": "SkiErg (técnica)",
+      "sets": 3,
+      "reps": "90 s",
+      "notes": "Ritmo suave, descansando 60–90 s al terminar cada ronda. Alternativa: remo ergómetro."
+    },
+    {
+      "day": "Miércoles",
+      "block": "C · Carrera controlada",
+      "name": "Trotadora",
+      "sets": 1,
+      "reps": "8–12 min",
+      "notes": "Alternar trote cómodo y caminata si no hay dolor; si aparece molestia de rodilla, parar de correr y optar por caminar suave o remo."
     },
     {
       "day": "Jueves",
@@ -164,71 +204,7 @@ const ROUTINE_DATA = {
       "notes": "Cadera atrás y extensión de cadera; no convertirlo en sentadilla."
     },
     {
-      "day": "Viernes (opcional)",
-      "block": "A · Superserie",
-      "name": "Jalón con agarre neutro",
-      "sets": 3,
-      "reps": "10-12",
-      "notes": "Segundo estímulo semanal de espalda."
-    },
-    {
-      "day": "Viernes (opcional)",
-      "block": "A · Superserie",
-      "name": "Pájaros / reverse fly",
-      "sets": 3,
-      "reps": "12-15",
-      "notes": "Deltoide posterior; carga moderada."
-    },
-    {
-      "day": "Viernes (opcional)",
-      "block": "B · Superserie",
-      "name": "Remo con pecho apoyado",
-      "sets": 3,
-      "reps": "10-12",
-      "notes": "Evitar impulso; controlar escápulas."
-    },
-    {
-      "day": "Viernes (opcional)",
-      "block": "B · Superserie",
-      "name": "Curl martillo",
-      "sets": 3,
-      "reps": "10-12",
-      "notes": "Controlar balanceo."
-    },
-    {
-      "day": "Viernes (opcional)",
-      "block": "C · Superserie",
-      "name": "Pullover en polea",
-      "sets": 2,
-      "reps": "12-15",
-      "notes": "Codos ligeramente flexionados."
-    },
-    {
-      "day": "Viernes (opcional)",
-      "block": "C · Superserie",
-      "name": "Extensión de tríceps en polea",
-      "sets": 2,
-      "reps": "10-12",
-      "notes": "Codos estables."
-    },
-    {
-      "day": "Viernes (opcional)",
-      "block": "D · Abdomen",
-      "name": "Dead bug",
-      "sets": 3,
-      "reps": "8-12 por lado",
-      "notes": "Control lumbar y respiración."
-    },
-    {
-      "day": "Viernes (opcional)",
-      "block": "D · Cardio",
-      "name": "Trotadora",
-      "sets": 1,
-      "reps": "15-20 min",
-      "notes": "Ritmo suave a moderado, únicamente si correr no provoca dolor de rodilla."
-    },
-    {
-      "day": "Sábado",
+      "day": "Viernes",
       "block": "A · Principal",
       "name": "Puente de glúteos / hip thrust (variante)",
       "sets": 3,
@@ -236,7 +212,7 @@ const ROUTINE_DATA = {
       "notes": "Usar variante distinta al lunes si es cómoda; no es necesario llegar al fallo."
     },
     {
-      "day": "Sábado",
+      "day": "Viernes",
       "block": "B · Fuerza cadera",
       "name": "Peso muerto rumano a una pierna asistido",
       "sets": 3,
@@ -244,7 +220,7 @@ const ROUTINE_DATA = {
       "notes": "Apoyarse para equilibrio; rango controlado. Si hay molestias, sustituir por pull-through."
     },
     {
-      "day": "Sábado",
+      "day": "Viernes",
       "block": "C · Circuito",
       "name": "Frog pumps",
       "sets": 3,
@@ -252,7 +228,7 @@ const ROUTINE_DATA = {
       "notes": "Pausa breve arriba; control."
     },
     {
-      "day": "Sábado",
+      "day": "Viernes",
       "block": "C · Circuito",
       "name": "Abducción en máquina o banda",
       "sets": 3,
@@ -260,34 +236,54 @@ const ROUTINE_DATA = {
       "notes": "Sin impulso."
     },
     {
-      "day": "Sábado",
-      "block": "D · Cardio opcional",
+      "day": "Viernes",
+      "block": "D · Espalda",
+      "name": "Remo con pecho apoyado",
+      "sets": 3,
+      "reps": "10–12",
+      "notes": "Técnica estable, carga moderada; sin impulso."
+    },
+    {
+      "day": "Viernes",
+      "block": "E · HYROX fácil",
+      "name": "Farmer's carry (mancuernas)",
+      "sets": 2,
+      "reps": "30 m",
+      "notes": "Cargas cómodas, postura alta. Descansar entre recorridos."
+    },
+    {
+      "day": "Viernes",
+      "block": "F · Cardio opcional",
       "name": "Trotadora",
       "sets": 1,
-      "reps": "10-20 min",
-      "notes": "Solo si es completamente tolerable; detener si aparece dolor."
+      "reps": "8–12 min",
+      "notes": "Solo si no hay dolor; trote fácil o caminata, sin intervalos intensos."
     }
   ],
   "profile": [
     {
+      "key": "Nombre",
+      "value": "Laura Camargo"
+    },
+    {
       "key": "Edad",
-      "value": "26 años."
+      "value": "26 años"
     },
     {
       "key": "Experiencia",
-      "value": "2 años de entrenamiento; nivel intermedio."
+      "value": "2 años de entrenamiento de fuerza; principiante en HYROX."
     },
     {
-      "key": "Disponibilidad",
-      "value": "4 a 5 días por semana."
+      "key": "Frecuencia",
+      "value": "De lunes a viernes, cinco sesiones. Miércoles de técnica y menor intensidad."
     },
     {
-      "key": "Duración por sesión",
-      "value": "Idealmente hasta 1 h 20 min como máximo."
+      "key": "Duración",
+      "value": "Idealmente no más de 1 h 20 min por sesión."
     },
     {
-      "key": "Objetivo prioritario",
-      "value": "Desarrollo de glúteos y piernas."
+      "key": "Objetivo",
+      "value": "Desarrollo de glúteos y piernas, espalda como prioridad de tren superior e iniciación progresiva a HYROX."
     },
     {
       "key": "Tren superior",
@@ -316,8 +312,24 @@ const ROUTINE_DATA = {
   ],
   "guidance": [
     {
-      "key": "Duración",
-      "value": "Objetivo de 60-80 minutos incluyendo calentamiento. Si se excede, reducir accesorios antes que acortar descansos de ejercicios principales."
+      "key": "Semana de entrenamiento",
+      "value": "Lunes: pierna/glúteos. Martes: espalda + SkiErg. Miércoles: HYROX introductorio suave. Jueves: glúteos/cadena posterior. Viernes: glúteos + espalda y final funcional. Sábado y domingo: descanso."
+    },
+    {
+      "key": "Aprender HYROX sin competir",
+      "value": "Iniciar con técnica, cargas ligeras y tramos cortos. Las distancias del plan son de aprendizaje: NO son las de una carrera oficial."
+    },
+    {
+      "key": "Distribución del esfuerzo",
+      "value": "Miércoles debe sentirse moderado (aprox. 5–6/10); si la semana resulta fatigante, recortar circuitos o sustituirlo por recuperación."
+    },
+    {
+      "key": "Rodilla y HYROX",
+      "value": "De momento no programar burpee broad jumps, sandbag lunges ni wall balls profundas. La carrera solo si es indolora; ante síntomas recurrentes, evaluación profesional."
+    },
+    {
+      "key": "Equipo",
+      "value": "SkiErg, remo ergómetro y trineo son opciones si el gimnasio los tiene. El farmer's carry se puede hacer con mancuernas. Si falta equipo, usar las alternativas indicadas."
     },
     {
       "key": "Calentamiento",
@@ -344,26 +356,6 @@ const ROUTINE_DATA = {
       "value": "Anotar carga, repeticiones y RIR de hip thrust, RDL y prensa (si es indolora)."
     },
     {
-      "key": "Semanas 1-2",
-      "value": "Adaptación al formato y evaluación de tolerancia de rodilla. Empezar conservador."
-    },
-    {
-      "key": "Semanas 3-4",
-      "value": "Aumentar repeticiones dentro del rango sin aumentar dolor."
-    },
-    {
-      "key": "Semanas 5-6",
-      "value": "Subir carga solo si la técnica es estable y no hay empeoramiento de síntomas."
-    },
-    {
-      "key": "Semana 7",
-      "value": "Valorar fatiga y molestias; descargar si hay caída de rendimiento o síntomas acumulados."
-    },
-    {
-      "key": "Semana 8",
-      "value": "Revisar registro, recuperación y tolerancia. Ajustar ejercicios y volumen."
-    },
-    {
       "key": "Cardio",
       "value": "La trotadora es preferida, pero correr implica impacto. Empezar con duración e intensidad tolerables; no correr con dolor ni usar intervalos intensos al inicio."
     },
@@ -375,5 +367,73 @@ const ROUTINE_DATA = {
       "key": "Dolor",
       "value": "No se puede determinar la causa por esta información. Modificar o retirar cualquier ejercicio que reproduzca dolor; valorar fisioterapia/medicina deportiva si se repite."
     }
-  ]
+  ],
+  "hyrox": {
+    "intro": "HYROX combina carrera y ocho estaciones funcionales. En LAUFIT aprendemos sus movimientos sin intentar las distancias ni cargas de competición; la prioridad es la técnica y la tolerancia de rodilla.",
+    "source": "https://hyrox.com/the-fitness-race/",
+    "stations": [
+      {
+        "name": "SkiErg",
+        "race": "1.000 m",
+        "learn": "Técnica de 90 segundos a 8 minutos, suave.",
+        "status": "Practicar"
+      },
+      {
+        "name": "Sled Push",
+        "race": "50 m",
+        "learn": "Por ahora observar y aprender; carga e impacto sobre rodilla pueden resultar molestos.",
+        "status": "Pendiente"
+      },
+      {
+        "name": "Sled Pull",
+        "race": "50 m",
+        "learn": "10–15 m de arrastre ligero si se controla la postura.",
+        "status": "Practicar"
+      },
+      {
+        "name": "Burpee Broad Jumps",
+        "race": "80 m",
+        "learn": "No introducir saltos por ahora; primero valorar rodilla.",
+        "status": "Posponer"
+      },
+      {
+        "name": "Rowing",
+        "race": "1.000 m",
+        "learn": "Remo de 250 m a ritmo cómodo.",
+        "status": "Practicar"
+      },
+      {
+        "name": "Farmer's Carry",
+        "race": "200 m",
+        "learn": "30–40 m con mancuernas ligeras.",
+        "status": "Practicar"
+      },
+      {
+        "name": "Sandbag Lunges",
+        "race": "100 m",
+        "learn": "No programar zancadas cargadas con molestias de rodilla.",
+        "status": "Posponer"
+      },
+      {
+        "name": "Wall Balls",
+        "race": "100 repeticiones",
+        "learn": "Aprender concepto y técnica más adelante, con rodilla tolerante y supervisión.",
+        "status": "Posponer"
+      }
+    ],
+    "progression": [
+      {
+        "key": "Comienzo",
+        "value": "Practicar 2–3 estaciones con técnica controlada, baja intensidad y descanso amplio. Registrar dolor y percepción de esfuerzo."
+      },
+      {
+        "key": "Cuando resulte cómodo",
+        "value": "Alargar un poco un tramo de remo o un carry, sin aumentar todo a la vez. El objetivo es consistencia, no velocidad."
+      },
+      {
+        "key": "Más adelante",
+        "value": "Incorporar transiciones carrera-estación solo si correr es indoloro y la recuperación semanal es adecuada. No hay obligación de competir."
+      }
+    ]
+  }
 };
