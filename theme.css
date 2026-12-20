@@ -132,3 +132,7 @@ body{overflow-x:clip}
 @media(max-width:900px){.welcome-monogram{opacity:.22}}
 @media(max-width:700px){.welcome-screen{padding:28px 22px;align-items:center}.welcome-brand{margin-bottom:40px}.welcome-screen h1{font-size:clamp(46px,12vw,72px)}.welcome-monogram{right:-20vw;bottom:0;opacity:.12}.welcome-enter{width:100%}.desktop-brand{display:none}}
 @media(prefers-reduced-motion:reduce){.welcome-screen{transition:none}}
+
+/* Keep one brand mark only. No secondary decorative logo. */
+.welcome-monogram{display:none!important}
+.technique-youtube{border:0;aspect-ratio:16/9;min-height:240px}
