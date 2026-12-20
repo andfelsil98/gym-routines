@@ -112,3 +112,23 @@ body{overflow-x:clip}
  html{scroll-padding-top:75px}
 }
 @media(min-width:701px){.mobile-toolbar{display:none!important}.nav{display:flex!important}}
+
+/* Welcome gate: entirely separate from app navigation */
+.welcome-screen{position:fixed;inset:0;z-index:150;display:flex;align-items:center;justify-content:center;overflow:auto;background:#161b14;color:#f4f7ef;padding:clamp(22px,6vw,80px);transition:opacity .35s ease,transform .35s ease}
+.welcome-screen[hidden]{display:none!important}.welcome-screen.is-leaving{opacity:0;transform:translateY(-14px);pointer-events:none}
+.welcome-inner{width:100%;max-width:980px;position:relative;z-index:2}
+.welcome-brand{display:flex;align-items:center;gap:13px;margin-bottom:clamp(30px,6vh,70px)}
+.welcome-eyebrow{font-size:12px;font-weight:800;letter-spacing:.13em;color:var(--accent);margin:0 0 16px}
+.welcome-screen h1{font:800 clamp(50px,8vw,112px)/.96 "Barlow Condensed",Impact,sans-serif;text-transform:uppercase;letter-spacing:-.02em;max-width:1000px;margin:0 0 22px}
+.welcome-screen h1 em{font-style:normal;color:var(--accent)}
+.welcome-desc{max-width:550px;font-size:clamp(15px,2vw,19px);line-height:1.65;color:#c8d5c2}
+.welcome-pills{display:flex;gap:10px;flex-wrap:wrap;margin:23px 0 28px}
+.welcome-pills span{padding:8px 13px;border:1px solid #4d5a45;background:#252e21;font-size:12px;font-weight:700}
+.welcome-enter{background:var(--accent);color:#182210;border:0;padding:16px 20px;min-height:56px;border-radius:4px;display:inline-flex;align-items:center;gap:25px;justify-content:space-between;font-size:15px;font-weight:800;cursor:pointer}
+.welcome-enter:hover{background:#e2ff9c}.welcome-enter span{font-size:22px}
+.welcome-small{color:#91a387;font-size:12px;margin:15px 0}
+.welcome-monogram{position:absolute;right:-2vw;bottom:-9vh;color:#303d27;font:900 clamp(240px,36vw,590px)/.8 "Barlow Condensed",Impact,sans-serif;letter-spacing:-.13em;pointer-events:none;opacity:.55}
+.desktop-brand{display:inline-flex;align-items:center;gap:8px;color:#f5f7f0;white-space:nowrap;font:900 22px/1 "Barlow Condensed",Impact,sans-serif;letter-spacing:.02em;padding-right:20px}
+@media(max-width:900px){.welcome-monogram{opacity:.22}}
+@media(max-width:700px){.welcome-screen{padding:28px 22px;align-items:center}.welcome-brand{margin-bottom:40px}.welcome-screen h1{font-size:clamp(46px,12vw,72px)}.welcome-monogram{right:-20vw;bottom:0;opacity:.12}.welcome-enter{width:100%}.desktop-brand{display:none}}
+@media(prefers-reduced-motion:reduce){.welcome-screen{transition:none}}
