@@ -1,28 +1,24 @@
 # LAUFIT
 
-App web de entrenamiento de **Laura Camargo**, con rutina de lunes a viernes centrada en glúteos, piernas, espalda y una introducción gradual a HYROX.
+App web de entrenamiento de **Laura Camargo**, de lunes a viernes. Prioriza fuerza e hipertrofia de pierna/glúteo, espalda, resistencia y aprendizaje progresivo de HYROX.
 
-## Qué incluye
+- Lunes: fuerza de pierna y glúteos, intervalos fáciles.
+- Martes: espalda, hombro y base aeróbica.
+- Miércoles: cadena posterior y mini HYROX de seis tramos de carrera y seis estaciones adaptadas.
+- Jueves: espalda, hombro, core y motor aeróbico con bicicleta.
+- Viernes: hipertrofia de glúteos y mini HYROX de cuatro tramos y cuatro estaciones.
+- Sábado y domingo: descanso.
 
-- Vista semanal con sesiones **de lunes a viernes** y descanso el fin de semana.
-- Ejercicios por día, agrupados en fuerza, superseries y circuitos con sus series, repeticiones e indicaciones.
-- Introducción a HYROX: estaciones, distancias de referencia de competición y alternativas de aprendizaje moderado.
-- Demostraciones en video para ejercicios compatibles; enlaces a búsquedas externas cuando no haya video enlazado.
-- Consejos de recuperación, progresión y cuidado de la rodilla.
-- Perfil de Laura y registro de cargas, repeticiones, RIR, molestias y notas.
-
-La introducción a HYROX no pretende reproducir una carrera oficial ni sustituir la enseñanza de técnica en persona. Si hay molestias de rodilla, no correr a través del dolor ni realizar movimientos que lo provoquen; consultar con fisioterapia/medicina deportiva si persisten, empeoran, o aparece hinchazón, bloqueo o inestabilidad.
+Cada sesión está presupuestada entre 60 y 80 min. La interfaz distingue series, superseries, ciclos aeróbicos y circuitos con pasos numerados, vueltas, descanso y tiempo estimado. Cada ejercicio tiene un video específico de YouTube, con enlace directo al mismo tutorial si falla el reproductor integrado. La guía HYROX incluye un video oficial y adaptaciones con material habitual. No requiere trineo, SkiErg, saltos ni farmer's carry. Si un ejercicio causa dolor de rodilla debe omitirse o sustituirse por una alternativa indolora; si el dolor es recurrente, consultar a un profesional.
 
 ## Sitio
-
 https://andfelsil98.github.io/gym-routines/
 
-Se publica con GitHub Pages desde `main` y `/(root)`. No requiere compilación ni dependencias para ejecutar.
+GitHub Pages desde `main`, sin compilación ni dependencias.
 
-## Privacidad de registros
+## Registros
+Las casillas del nuevo programa tienen identificadores por bloque/paso; se reinician respecto a la rutina anterior. Los registros de cargas se conservan y se guardan solo en localStorage, con exportación CSV. No se sincronizan entre dispositivos.
 
-Las casillas y el registro de cargas se guardan solo en el `localStorage` del navegador. No se sincronizan entre dispositivos ni se suben a GitHub. Es posible exportar los registros en CSV.
-
-## Referencia de estaciones HYROX
-
-https://hyrox.com/the-fitness-race/
+## Referencias
+- https://hyrox.com/the-fitness-race/
+- https://www.orthoinfo.org/es/staying-healthy/fitness--exercise/knee-exercises/
