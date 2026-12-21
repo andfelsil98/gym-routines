@@ -170,3 +170,60 @@ body:has(.welcome-screen:not([hidden])){overflow:hidden!important;height:100dvh}
  .welcome-inner{gap:5px}
  .welcome-enter{min-height:42px}
 }
+
+/* Training sessions: explicit round sequence and responsive doses */
+.day-name span:last-child{white-space:nowrap;letter-spacing:0;color:var(--accent);font-weight:800;font-size:11px}
+.day-card.rest .day-name span:last-child{color:var(--muted)}
+.session-meta{min-width:180px;max-width:420px;text-align:right}
+.session-time{display:block;color:var(--accent);font:800 29px/1 "Barlow Condensed",sans-serif;margin-bottom:8px}
+.block-header{gap:11px;align-items:center}
+.block-title{flex:1;min-width:0}
+.block-duration{margin-left:auto;color:var(--accent);font-size:12px;font-weight:800;white-space:nowrap}
+.block-guide{padding:16px 20px;background:#20251e;border-bottom:1px solid #394035;display:grid;gap:8px}
+.block-guide p{margin:0;line-height:1.6}
+.block-instruction{color:#e4eadc;font-size:14px}
+.block-facts{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px}
+.block-facts strong,.hyrox-tag{display:inline-block;padding:5px 9px;border:1px solid #71844b;background:#303a20;color:var(--accent);border-radius:3px}
+.block-facts span:not(.hyrox-tag){color:#d4dfc9}
+.round-hint{color:var(--muted);font-size:12px}
+.block-circuit,.block-superset{border-color:#536242}
+.block-circuit .block-header{background:#303c24}
+.step-label{display:block;color:var(--accent);font-size:11px;font-weight:800;letter-spacing:.06em;margin-bottom:5px}
+.exercise-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}
+.exercise-actions .technique-trigger{margin:0}
+.technique-trigger.alternative-trigger{background:transparent;color:#c9d4c1;border-color:#4c5946}
+.exercise .dose{white-space:normal;max-width:170px;min-width:84px}
+.exercise.is-completed{background:#222c1d}
+.exercise.is-completed .check{accent-color:var(--accent)}
+.hyrox-actions{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 24px}
+.station-card .technique-trigger{margin-top:12px}
+.notice a{color:var(--accent)}
+.technique-youtube{width:100%;min-height:0;aspect-ratio:16/9;background:#0a0c09}
+@media(max-width:700px){
+ .detail-intro{display:block}
+ .session-meta{min-width:0;text-align:left;border-top:1px solid #48533e;margin-top:14px;padding-top:12px}
+ .session-time{font-size:25px}
+ .block-header{gap:8px}
+ .block-duration{font-size:11px}
+ .block-guide{padding:12px 13px}
+ .block-instruction{font-size:13px}
+ .exercise{grid-template-columns:25px minmax(0,1fr);gap:8px 10px}
+ .exercise .dose{grid-column:2;text-align:left;display:flex;align-items:baseline;gap:7px;max-width:none;min-width:0;grid-row:2}
+ .exercise .dose strong{font-size:22px;line-height:1.1}
+ .exercise .dose small{font-size:11px}
+ .exercise-detail{grid-column:2;min-width:0}
+ .exercise-actions{gap:6px}
+ .exercise-actions .technique-trigger{max-width:100%;white-space:normal;text-align:left}
+ .hyrox-actions .btn{flex:1 1 auto}
+}
+
+.exercise{grid-template-columns:30px minmax(0,1fr)}
+.exercise-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:7px}
+.exercise-heading h4{margin:0;flex:1}
+.exercise-heading .dose{flex:0 0 auto}
+.exercise-heading .dose strong{line-height:1.05}
+@media(max-width:700px){
+ .exercise{grid-template-columns:25px minmax(0,1fr)}
+ .exercise-heading{display:flex;flex-direction:column;gap:5px;margin-bottom:8px}
+ .exercise-heading .dose{display:flex;align-items:baseline;gap:7px;text-align:left}
+}
