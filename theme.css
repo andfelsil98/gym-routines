@@ -227,3 +227,35 @@ body:has(.welcome-screen:not([hidden])){overflow:hidden!important;height:100dvh}
  .exercise-heading{display:flex;flex-direction:column;gap:5px;margin-bottom:8px}
  .exercise-heading .dose{display:flex;align-items:baseline;gap:7px;text-align:left}
 }
+
+/* Editable weekly schedule */
+.week-heading{align-items:center}
+.week-edit-button{flex-shrink:0}
+.week-editor[hidden],.week-feedback[hidden],.week-recovery[hidden],.week-edit-button[hidden]{display:none!important}
+.week-editor{display:flex;align-items:center;justify-content:space-between;gap:20px;background:#20291b;border:1px solid #526b39;border-left:4px solid var(--accent);padding:16px 18px;margin-bottom:16px;border-radius:5px}
+.week-editor-text{min-width:0;max-width:680px}
+.week-editor-text strong{font-size:15px;color:var(--accent)}
+.week-editor-text p{margin:6px 0 0;font-size:13px;line-height:1.6;color:#e1ead8}
+.week-editor-text .week-selection{color:var(--accent);font-weight:700}
+.week-editor-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.week.is-editing .day-card:not(.rest){cursor:grab;border-style:dashed;user-select:none;transition:border-color .15s,background .15s}
+.week.is-editing .day-card:not(.rest):after{content:none}
+.week.is-editing .day-card.swap-selected,.week.is-editing .day-card.drag-over{border:2px solid var(--accent);background:#293a21;box-shadow:0 0 0 2px #c9fb5122}
+.week.is-editing .day-card.drag-source{opacity:.55;cursor:grabbing}
+.week.is-editing .day-card:not(.rest):hover{transform:none}
+.swap-handle{display:block;color:var(--accent);font-size:12px;font-weight:800;margin-top:14px}
+.week-feedback{color:var(--accent);font-size:13px;font-weight:700;line-height:1.5;margin:12px 0}
+.week-recovery{font-size:13px;line-height:1.6;color:#f5d59a;background:#373024;border:1px solid #6b5838;padding:12px 16px;margin:12px 0;border-radius:4px}
+@media(max-width:700px){
+ .week-heading{flex-wrap:wrap;gap:10px}
+ .week-editor{flex-direction:column;align-items:stretch;gap:12px;padding:13px}
+ .week-editor-actions{justify-content:stretch;gap:7px}
+ .week-editor-actions .btn{flex:1 1 auto}
+ .week-editor-actions #saveWeek{flex:1 1 100%}
+ .week.is-editing{grid-template-columns:1fr}
+ .week.is-editing .day-card{min-height:0;padding:14px 16px}
+ .week.is-editing .day-card h3{margin:10px 0 6px}
+ .week.is-editing .day-card p{margin-top:0}
+ .week.is-editing .day-card.rest{min-height:0}
+ .swap-handle{margin-top:10px}
+}
