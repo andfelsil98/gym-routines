@@ -3,8 +3,8 @@ const ROUTINE_DATA = {
     {
       "day": "Lunes",
       "session": "Pierna y glúteos · Fuerza",
-      "focus": "Prioridad a glúteos y cuádriceps; cardio fácil para recuperar.",
-      "format": "64–73 min",
+      "focus": "Hip thrust, búlgaras y prensa para glúteos y cuádriceps, más cardio fácil.",
+      "format": "68–79 min",
       "cardio": "20 min de intervalos suaves",
       "intensity": "Fuerza alta · cardio suave"
     },
@@ -76,16 +76,25 @@ const ROUTINE_DATA = {
     },
     {
       "day": "Lunes",
-      "block": "C · Fuerza de pierna",
-      "name": "Prensa inclinada (rango cómodo)",
+      "block": "C · Fuerza unilateral",
+      "name": "Sentadilla búlgara con mancuernas",
       "sets": 3,
+      "reps": "8–10 por pierna",
+      "notes": "RIR 2–3. Apoya el pie trasero en un banco firme y bajo. Empieza con peso corporal para comprobar tolerancia; añade mancuernas si el movimiento es indoloro. Baja con control, ligera inclinación del torso y apoyo estable del pie delantero. Si aparece dolor de rodilla, detén el ejercicio.",
+      "id": "Lunes|C · Fuerza unilateral|bulgara"
+    },
+    {
+      "day": "Lunes",
+      "block": "D · Fuerza de pierna",
+      "name": "Prensa inclinada (rango cómodo)",
+      "sets": 2,
       "reps": "10–12 rep",
-      "notes": "RIR 2–3. Espalda y pelvis apoyadas; profundidad cómoda. Si duele, omite.",
+      "notes": "RIR 2–3. Espalda y pelvis apoyadas; profundidad cómoda. Mantén el esfuerzo controlado después de las búlgaras. Si duele, omite.",
       "id": "Lunes|C · Fuerza de pierna|1"
     },
     {
       "day": "Lunes",
-      "block": "D · Superserie de accesorios",
+      "block": "E · Aislamiento de glúteo",
       "name": "Abducción en máquina",
       "sets": 3,
       "reps": "15–20 rep",
@@ -94,16 +103,7 @@ const ROUTINE_DATA = {
     },
     {
       "day": "Lunes",
-      "block": "D · Superserie de accesorios",
-      "name": "Elevación de talones con mancuernas",
-      "sets": 3,
-      "reps": "12–15 rep",
-      "notes": "De pie, sube y baja los talones lentamente; usa apoyo si lo necesitas.",
-      "id": "Lunes|D · Superserie de accesorios|2"
-    },
-    {
-      "day": "Lunes",
-      "block": "E · Resistencia fácil",
+      "block": "F · Resistencia fácil",
       "name": "Trotadora",
       "sets": 5,
       "reps": "3 + 1 min",
@@ -113,7 +113,7 @@ const ROUTINE_DATA = {
     },
     {
       "day": "Lunes",
-      "block": "F · Vuelta a la calma",
+      "block": "G · Vuelta a la calma",
       "name": "Trotadora",
       "sets": 1,
       "reps": "5 min",
@@ -450,26 +450,29 @@ const ROUTINE_DATA = {
         "minutes": 15,
         "how": "Completa todas las series de hip thrust antes del siguiente bloque. Incluye 1–2 aproximaciones. Descansa 2 min entre series efectivas."
       },
-      "C · Fuerza de pierna": {
+      "C · Fuerza unilateral": {
         "type": "strength",
-        "minutes": 11,
-        "how": "Una serie a la vez. Descansa 90–120 s. Si la rodilla molesta, deja la prensa sin intentar compensar con más carga."
+        "minutes": 12,
+        "how": "Haz 8–10 repeticiones con una pierna y luego la otra. Descansa 90–120 s después de completar ambos lados. Repite hasta terminar 3 series por pierna; no es superserie."
       },
-      "D · Superserie de accesorios": {
-        "type": "superset",
-        "minutes": 11,
-        "how": "Completa el paso 1 y luego el paso 2 (cambio de 15–30 s). Descansa 75 s al terminar ambos. Repite la pareja completa 3 veces.",
-        "rounds": 3,
-        "rest": "75 s al finalizar cada vuelta"
+      "D · Fuerza de pierna": {
+        "type": "strength",
+        "minutes": 8,
+        "how": "Completa 2 series de prensa con 90–120 s de descanso. Si la rodilla molesta, omite sin compensar con mayor carga."
       },
-      "E · Resistencia fácil": {
+      "E · Aislamiento de glúteo": {
+        "type": "strength",
+        "minutes": 7,
+        "how": "Completa 3 series de abducción, descansando 60–75 s entre series."
+      },
+      "F · Resistencia fácil": {
         "type": "cardio",
         "minutes": 20,
         "how": "5 ciclos de 3 min de caminata rápida / trote muy suave y 1 min caminando. No busques velocidad; RPE 4–5.",
         "rounds": 5,
         "rest": "1 min caminando incluido"
       },
-      "F · Vuelta a la calma": {
+      "G · Vuelta a la calma": {
         "type": "cooldown",
         "minutes": 5,
         "how": "Reduce el ritmo de forma gradual hasta recuperar respiración."
@@ -658,7 +661,7 @@ const ROUTINE_DATA = {
     },
     {
       "key": "Decisiones del programa",
-      "value": "Sin curl femoral en máquina, extensiones de cuádriceps, farmer’s carry ni máquinas HYROX especializadas. Sin saltos ni zancadas profundas; patrones de rodilla solo con técnica y rango indoloros."
+      "value": "Sin curl femoral en máquina, extensiones de cuádriceps, farmer’s carry ni máquinas HYROX especializadas. Se incluyen búlgaras en rango indoloro; sin saltos ni zancadas profundas."
     },
     {
       "key": "Importante",
@@ -750,8 +753,9 @@ const ROUTINE_DATA = {
       {
         "name": "Sandbag Lunges",
         "race": "100 m",
-        "learn": "No se programan zancadas cargadas por las molestias de rodilla.",
-        "status": "Posponer"
+        "learn": "Lunes: sentadilla búlgara como preparación de fuerza y estabilidad unilateral. No replica la zancada con saco de competición; las zancadas cargadas específicas se introducen más adelante según tolerancia.",
+        "status": "Preparación",
+        "exercise": "Sentadilla búlgara con mancuernas"
       },
       {
         "name": "Wall Balls",
@@ -803,10 +807,6 @@ const ROUTINE_DATA = {
     "Abducción en máquina": {
       "id": "tn-ABeb1QAM",
       "title": "Morgan, M.S., CPT · Seated hip abduction machine"
-    },
-    "Elevación de talones con mancuernas": {
-      "id": "wxwY7GXxL4k",
-      "title": "Bodybuilding.com · Standing dumbbell calf raises"
     },
     "Jalón al pecho": {
       "id": "JGeRYIZdojU",
@@ -876,6 +876,11 @@ const ROUTINE_DATA = {
     "Patada de glúteo en polea": {
       "id": "SqO-VUEak2M",
       "title": "PureGym · Cable kickback"
+    },
+    "Sentadilla búlgara con mancuernas": {
+      "id": "6FWMJ57rWJE",
+      "title": "Fitness Lab · Dumbbell rear foot elevated split squat",
+      "note": "Comienza sin carga si es necesario. Ajusta el recorrido para que sea indoloro, sin buscar profundidad máxima."
     }
   }
 };
